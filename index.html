@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Optimum Solar Power - Commercial Presence Audit</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --ink:#e6edf3; --mut:#9aa7b4; --line:#2a3340; --accent:#2f81f7;
+    --good:#3fb950; --gradF:#f85149; --gradD:#e8702a; --gradC:#d29922; --gradB:#3fb950; --gradA:#2ea043;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--mut);font-weight:600}
+  header{padding:46px 0 28px;border-bottom:1px solid var(--line);background:radial-gradient(1200px 400px at 70% -10%,rgba(47,129,247,.18),transparent)}
+  h1{font-size:30px;font-weight:800;margin:10px 0 6px}
+  .sub{color:var(--mut);font-size:15px}
+  .hero{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center;margin:34px 0 8px}
+  @media(max-width:760px){.hero{grid-template-columns:1fr}}
+  .gradecard{background:linear-gradient(160deg,#2a2410,#1c2330);border:1px solid var(--line);border-radius:18px;padding:26px;text-align:center}
+  .bigletter{font-size:96px;font-weight:900;line-height:1;color:var(--gradC);text-shadow:0 0 40px rgba(210,153,34,.35)}
+  .score100{font-size:18px;color:var(--mut);margin-top:6px}
+  .heroread h2{font-size:21px;font-weight:800;margin-bottom:10px}
+  .heroread p{color:var(--mut);font-size:15.5px}
+  .heroread .tag{display:inline-block;margin-top:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;background:var(--panel)}
+  section{padding:34px 0;border-bottom:1px solid var(--line)}
+  .h{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin-bottom:18px}
+  .flagbox{background:linear-gradient(160deg,#12233a,#1c2330);border:1px solid #2b5c8a;border-radius:16px;padding:24px}
+  .flagbox h3{font-size:18px;font-weight:800;color:#79b8f3;margin-bottom:10px}
+  .flagbox p{color:var(--mut);font-size:14.5px}
+  .flagbox p + p{margin-top:10px}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+  @media(max-width:700px){.split{grid-template-columns:1fr}}
+  .spcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .spcard b{display:block;font-size:14px;margin-bottom:8px}
+  .spcard.can b{color:var(--good)} .spcard.cant b{color:#f0a279}
+  .spcard ul{list-style:none;font-size:13.5px;color:var(--mut)}
+  .spcard li{padding:5px 0;border-bottom:1px dashed var(--line)}
+  .spcard li:last-child{border:none}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .row{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+  .rname{font-weight:600;font-size:15px}
+  .bar{height:7px;background:#0b0f15;border-radius:99px;margin-top:9px;overflow:hidden}
+  .fill{height:100%;border-radius:99px}
+  .badge{font-weight:800;font-size:15px;min-width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#0d1117}
+  .gF{background:var(--gradF)}.gD{background:var(--gradD)}.gC{background:var(--gradC)}.gB{background:var(--gradB);color:#06210f}.gA{background:var(--gradA);color:#06210f}
+  .sc{font-size:12px;color:var(--mut);margin-top:3px}
+  .opp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.opp{grid-template-columns:1fr}}
+  .ocard{background:linear-gradient(160deg,#0f2417,#161b22);border:1px solid #1f6f3a;border-radius:14px;padding:20px;text-align:center}
+  .ocard.warn{background:linear-gradient(160deg,#2e2414,#161b22);border-color:#7a5e2b}
+  .ocard .lab{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut)}
+  .ocard .big{font-size:30px;font-weight:900;color:var(--good);margin:8px 0 2px}
+  .ocard.warn .big{color:var(--gradC)}
+  .ocard .small{font-size:13px;color:var(--mut)}
+  .oppnote{color:var(--mut);font-size:14px;margin-top:14px}
+  .arrow{display:flex;align-items:center;justify-content:center;gap:18px;margin:6px 0 2px;flex-wrap:wrap}
+  .pill{font-size:60px;font-weight:900;line-height:1}
+  .pill.from{color:var(--gradC)} .pill.to{color:var(--gradA)}
+  .pilllab{font-size:12px;color:var(--mut);text-align:center;text-transform:uppercase;letter-spacing:.1em}
+  .ar{font-size:34px;color:var(--mut)}
+  ul.road{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:760px){ul.road{grid-template-columns:1fr}}
+  ul.road li{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:14.5px}
+  .road2 li{border-left-color:var(--good)}
+  .cta{text-align:center;padding:40px 0 56px}
+  .cta h2{font-size:22px;font-weight:800;margin-bottom:8px}
+  .cta p{color:var(--mut);font-size:15px}
+  footer{color:var(--mut);font-size:12.5px;text-align:center;padding:22px 0 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Commercial Presence Audit</div>
+    <h1>Optimum Solar Power</h1>
+    <div class="sub">Riverside, CA &nbsp;·&nbsp; Commercial, Government &amp; Residential Solar, Storage &amp; Electrical</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="gradecard">
+      <div class="eyebrow">Overall Grade</div>
+      <div class="bigletter">D+</div>
+      <div class="score100">44 / 100</div>
+    </div>
+    <div class="heroread">
+      <h2>You can build it. A commercial buyer checking you out can't tell.</h2>
+      <p>Nine years trading, an A general engineering licence alongside C-10 and C-46, PPA financing, and fifteen live commercial projects on Procore. That's real commercial capability. But the website names <b>no clients, no project case studies and no system sizes</b>, there are 13 Google reviews, the BBB profile is unrated and the SolarReviews listing is unclaimed. Procurement checks all of that before they shortlist anyone.</p>
+      <span class="tag">9 yrs · A + C-10 + C-46 &nbsp;•&nbsp; 15 live commercial projects &nbsp;•&nbsp; 0 case studies published</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="h">The Finding That Matters Most</div>
+    <div class="flagbox">
+      <h3>The gap isn't capability. It's evidence.</h3>
+      <p>Two more commercial jobs is a modest, achievable ask for a company with this licence stack. Commercial solar buyers — facilities managers, school districts, procurement officers — don't buy the way homeowners do. They shortlist on references, then verify.</p>
+      <div class="split">
+        <div class="spcard can">
+          <b>✓ What you can actually do (verified)</b>
+          <ul>
+            <li>A General Engineering + C-10 + C-46 licences</li>
+            <li>PPA, lease, loan and cash financing</li>
+            <li>Medium/high-voltage substations, transformers, UPS</li>
+            <li>15 live commercial projects on Procore</li>
+            <li>Schools, government, farms, small business</li>
+          </ul>
+        </div>
+        <div class="spcard cant">
+          <b>✗ What a buyer can find</b>
+          <ul>
+            <li>No named clients anywhere</li>
+            <li>No project case studies</li>
+            <li>No system sizes or kW figures</li>
+            <li>13 Google reviews, BBB unrated</li>
+            <li>SolarReviews profile unclaimed</li>
+          </ul>
+        </div>
+      </div>
+      <p>The A licence is the notable one — general engineering is what ground-mount, carport and utility-scale work requires, and most residential-only shops don't hold it. It's a genuine differentiator that appears nowhere in the marketing.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="h">The Scorecard - 12 Categories</div>
+    <div class="grid">
+      <div class="row"><div><div class="rname">Licensing &amp; Credentials</div><div class="bar"><div class="fill" style="width:88%;background:var(--gradA)"></div></div><div class="sc">CSLB #1024381 active, A + C-10 + C-46, no complaints or discipline</div></div><div class="badge gA">A</div></div>
+      <div class="row"><div><div class="rname">Commercial Capability</div><div class="bar"><div class="fill" style="width:80%;background:var(--gradB)"></div></div><div class="sc">PPA financing, HV electrical, 15 live commercial projects</div></div><div class="badge gB">B+</div></div>
+      <div class="row"><div><div class="rname">Trading History</div><div class="bar"><div class="fill" style="width:78%;background:var(--gradB)"></div></div><div class="sc">Incorporated 2017, active, good standing with SoS and FTB</div></div><div class="badge gB">B</div></div>
+      <div class="row"><div><div class="rname">Project Case Studies</div><div class="bar"><div class="fill" style="width:3%;background:var(--gradF)"></div></div><div class="sc">Zero published - no client names, no kW, no outcomes</div></div><div class="badge gF">F</div></div>
+      <div class="row"><div><div class="rname">Proof of Work</div><div class="bar"><div class="fill" style="width:10%;background:var(--gradF)"></div></div><div class="sc">Two phone snapshots on the entire site for a 9-year installer</div></div><div class="badge gF">F</div></div>
+      <div class="row"><div><div class="rname">Reviews &amp; Third-Party Proof</div><div class="bar"><div class="fill" style="width:32%;background:var(--gradD)"></div></div><div class="sc">5.0 but only 13 Google reviews; BBB unrated; SolarReviews unclaimed</div></div><div class="badge gD">D+</div></div>
+      <div class="row"><div><div class="rname">Industry Network Presence</div><div class="bar"><div class="fill" style="width:15%;background:var(--gradF)"></div></div><div class="sc">Not in the EnergySage network - a major commercial discovery channel</div></div><div class="badge gF">F</div></div>
+      <div class="row"><div><div class="rname">Website Design &amp; UX</div><div class="bar"><div class="fill" style="width:45%;background:var(--gradD)"></div></div><div class="sc">Functional WordPress, residential-shaped, no commercial track</div></div><div class="badge gD">C-</div></div>
+      <div class="row"><div><div class="rname">Commercial Lead Capture</div><div class="bar"><div class="fill" style="width:22%;background:var(--gradF)"></div></div><div class="sc">No commercial enquiry path - a school and a homeowner use the same form</div></div><div class="badge gF">D-</div></div>
+      <div class="row"><div><div class="rname">Claim Substantiation</div><div class="bar"><div class="fill" style="width:28%;background:var(--gradD)"></div></div><div class="sc">NABCEP and "three CA offices" both self-stated; one address on every registry</div></div><div class="badge gD">D</div></div>
+      <div class="row"><div><div class="rname">Local SEO &amp; Google Profile</div><div class="bar"><div class="fill" style="width:40%;background:var(--gradD)"></div></div><div class="sc">Profile exists with 5.0, but thin volume and no commercial targeting</div></div><div class="badge gD">D+</div></div>
+      <div class="row"><div><div class="rname">Tracking &amp; Ads Readiness</div><div class="bar"><div class="fill" style="width:20%;background:var(--gradF)"></div></div><div class="sc">No meaningful conversion tracking for a commercial pipeline</div></div><div class="badge gF">F</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="h">What the Numbers Say Today</div>
+    <div class="opp">
+      <div class="ocard"><div class="lab">Live commercial projects</div><div class="big">15</div><div class="small">26 total since 2022 — real, current activity</div></div>
+      <div class="ocard warn"><div class="lab">Case studies published</div><div class="big">0</div><div class="small">no client names, no kW, no outcomes anywhere</div></div>
+      <div class="ocard warn"><div class="lab">Google reviews</div><div class="big">13</div><div class="small">5.0 rating, but thin for a nine-year company</div></div>
+    </div>
+    <p class="oppnote">Fifteen live commercial projects and zero published case studies is the entire audit in one line. The work is being done — it just isn't being turned into the evidence that wins the next one. For commercial procurement, an unreferenced installer usually doesn't reach the shortlist, regardless of licence stack.</p>
+  </section>
+
+  <section>
+    <div class="h">Projected Grade After Build</div>
+    <div class="arrow">
+      <div><div class="pill from">D+</div><div class="pilllab">Today · 44/100</div></div>
+      <div class="ar">→</div>
+      <div><div class="pill to">A-</div><div class="pilllab">After build · 88-90/100</div></div>
+    </div>
+    <p class="oppnote" style="text-align:center">The licences and the project history already exist. None of it is published.</p>
+  </section>
+
+  <section>
+    <div class="h">Priority Roadmap - Fix First</div>
+    <ul class="road">
+      <li>Three to five commercial case studies: client type, kW, outcome, timeline</li>
+      <li>A commercial enquiry path separate from residential - different buyer, different questions</li>
+      <li>Lead with the A general engineering licence; most competitors don't hold one</li>
+      <li>Claim the SolarReviews profile and get the BBB listing rated</li>
+    </ul>
+    <div class="h" style="margin-top:24px">Build Next - Compounding Growth</div>
+    <ul class="road road2">
+      <li>Join the EnergySage network - a real commercial discovery channel you're absent from</li>
+      <li>Real project photography to replace the two phone snapshots</li>
+      <li>Substantiate or remove the NABCEP and multi-office claims</li>
+      <li>Conversion tracking before any commercial paid spend begins</li>
+    </ul>
+  </section>
+
+  <div class="cta">
+    <h2>Fifteen live commercial projects. Zero of them published.</h2>
+    <p>Two more jobs doesn't need more capability. It needs the last fifteen turned into evidence.</p>
+  </div>
+
+</div>
+
+<footer>Prepared by Andrei Givero · AG Consulting &nbsp;|&nbsp; andrei170.github.io/ag1</footer>
+</body>
+</html>

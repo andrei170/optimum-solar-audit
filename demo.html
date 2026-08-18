@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Optimum Solar Power - Commercial Solar &amp; Electrical | Concept</title>
+<style>
+  :root{
+    --ink:#111418;
+    --deep:#0e1b2a;
+    --gold:#f2a516;
+    --gold-d:#c9860c;
+    --paper:#f6f3ee;
+    --line:rgba(255,255,255,.14);
+    --serif:Georgia,'Times New Roman',Times,serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 26px}
+  h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .eyebrow{font-family:var(--sans);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+
+  /* NAV */
+  nav{position:absolute;top:0;left:0;right:0;z-index:20;padding:20px 0}
+  .navin{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{font-family:var(--serif);font-size:22px;color:#fff;letter-spacing:.01em}
+  .logo span{color:var(--gold)}
+  .navlinks{display:flex;gap:26px;list-style:none}
+  .navlinks a{color:rgba(255,255,255,.82);text-decoration:none;font-size:13.5px;font-weight:500;letter-spacing:.02em}
+  .navlinks a:hover{color:#fff}
+  .navcall{color:#fff;text-decoration:none;font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.35);padding:9px 16px;border-radius:4px}
+  .navcall:hover{background:var(--gold);border-color:var(--gold);color:#111}
+  @media(max-width:900px){.navlinks{display:none}}
+
+  /* HERO */
+  .hero{position:relative;min-height:660px;display:flex;align-items:center;padding:130px 0 70px;
+    background:linear-gradient(100deg,rgba(10,20,32,.93) 0%,rgba(10,20,32,.80) 46%,rgba(10,20,32,.55) 100%),
+      url('https://optimumsolarpower.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-29-at-6.28.54-AM-2.jpeg') center/cover no-repeat;
+    background-color:var(--deep);color:#fff}
+  .herogrid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;width:100%}
+  @media(max-width:960px){.herogrid{grid-template-columns:1fr;gap:36px}.hero{min-height:0}}
+  .hero .eyebrow{color:var(--gold);margin-bottom:18px}
+  .hero h1{font-size:57px;line-height:1.07;margin-bottom:20px}
+  @media(max-width:700px){.hero h1{font-size:38px}}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lede{font-size:17.5px;color:rgba(255,255,255,.80);max-width:560px;margin-bottom:26px}
+  .credrow{display:flex;flex-wrap:wrap;gap:10px}
+  .cred{border:1px solid var(--line);border-radius:3px;padding:7px 13px;font-size:12.5px;color:rgba(255,255,255,.88);background:rgba(255,255,255,.05);letter-spacing:.02em}
+  .cred b{color:var(--gold);font-weight:700}
+
+  /* HERO FORM */
+  .formcard{background:#fff;color:var(--ink);border-radius:6px;padding:30px 28px 26px;box-shadow:0 30px 70px rgba(0,0,0,.42)}
+  .formcard .ft{font-family:var(--serif);font-size:25px;line-height:1.2;margin-bottom:6px}
+  .formcard .fs{font-size:13.5px;color:#5c6672;margin-bottom:20px}
+  .formcard label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#6b7480;margin-bottom:6px}
+  .formcard input,.formcard select{width:100%;padding:12px 13px;border:1px solid #d8d3ca;border-radius:4px;font-size:15px;font-family:var(--sans);margin-bottom:15px;background:#fdfcfa;color:var(--ink)}
+  .formcard input:focus,.formcard select:focus{outline:none;border-color:var(--gold)}
+  .btn{width:100%;background:var(--gold);color:#141414;border:none;padding:15px;border-radius:4px;font-size:15px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;font-family:var(--sans);transition:background .18s ease}
+  .btn:hover{background:var(--gold-d)}
+  .fnote{font-size:11.5px;color:#8b939c;text-align:center;margin-top:12px}
+
+  /* TRUST BAR */
+  .trust{background:var(--ink);color:#fff;padding:22px 0;border-top:3px solid var(--gold)}
+  .trustin{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+  .ti{display:flex;flex-direction:column;gap:2px;min-width:150px}
+  .ti .n{font-family:var(--serif);font-size:25px;color:var(--gold);line-height:1}
+  .ti .l{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.62);font-weight:600}
+
+  /* SECTIONS */
+  section{padding:82px 0}
+  .sechead{max-width:720px;margin-bottom:44px}
+  .sechead .eyebrow{color:var(--gold-d);margin-bottom:14px}
+  .sechead h2{font-size:40px;line-height:1.13;margin-bottom:14px}
+  @media(max-width:700px){.sechead h2{font-size:29px}}
+  .sechead p{font-size:16.5px;color:#5c6672}
+  .center{margin-left:auto;margin-right:auto;text-align:center}
+
+  /* SERVICES */
+  .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:900px){.svc{grid-template-columns:1fr}}
+  .scard{border:1px solid #e5e0d7;border-radius:6px;overflow:hidden;background:#fff;transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column}
+  .scard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.10)}
+  .scard .top{height:172px;background-size:cover;background-position:center;position:relative}
+  .scard .badge{position:absolute;left:14px;top:14px;background:var(--gold);color:#141414;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:3px}
+  .scard .body{padding:22px 22px 24px;flex:1;display:flex;flex-direction:column}
+  .scard h3{font-size:22px;margin-bottom:9px}
+  .scard p{font-size:14.5px;color:#5c6672;margin-bottom:14px}
+  .scard ul{list-style:none;font-size:13.5px;color:#3d4650;margin-top:auto}
+  .scard li{padding:6px 0;border-top:1px solid #eeeae3}
+  .scard li:before{content:"—";color:var(--gold-d);margin-right:9px}
+
+  /* LICENCE STRIP */
+  .lic{background:var(--paper);border-top:1px solid #e5e0d7;border-bottom:1px solid #e5e0d7}
+  .licgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  @media(max-width:900px){.licgrid{grid-template-columns:1fr;gap:30px}}
+  .licbox{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .lb{background:#fff;border:1px solid #e5e0d7;border-radius:6px;padding:20px}
+  .lb .c{font-family:var(--serif);font-size:31px;color:var(--deep);line-height:1}
+  .lb .t{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8b939c;font-weight:700;margin-top:7px}
+  .lb .d{font-size:13.5px;color:#5c6672;margin-top:8px}
+
+  /* CASE STUDIES */
+  .cs{background:var(--deep);color:#fff}
+  .cs .sechead .eyebrow{color:var(--gold)}
+  .cs .sechead p{color:rgba(255,255,255,.68)}
+  .csgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:900px){.csgrid{grid-template-columns:1fr}}
+  .cc{border:1px solid var(--line);border-radius:6px;background:rgba(255,255,255,.04);overflow:hidden;transition:transform .2s ease}
+  .cc:hover{transform:translateY(-4px)}
+  .cc .ch{padding:22px 22px 0}
+  .cc .kw{font-family:var(--serif);font-size:34px;color:var(--gold);line-height:1}
+  .cc .ct{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55);font-weight:700;margin-top:6px}
+  .cc .cb{padding:16px 22px 24px}
+  .cc h3{font-size:19px;margin-bottom:8px}
+  .cc p{font-size:14px;color:rgba(255,255,255,.70)}
+  .csnote{margin-top:26px;font-size:13px;color:rgba(255,255,255,.42);text-align:center;font-style:italic}
+
+  /* PROCESS */
+  .proc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  @media(max-width:900px){.proc{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.proc{grid-template-columns:1fr}}
+  .pstep{border-top:2px solid var(--gold);padding-top:16px}
+  .pstep .num{font-family:var(--serif);font-size:15px;color:var(--gold-d);letter-spacing:.14em}
+  .pstep h3{font-size:19px;margin:6px 0 8px}
+  .pstep p{font-size:14px;color:#5c6672}
+
+  /* FINANCE BAND */
+  .fin{position:relative;color:#fff;
+    background:linear-gradient(180deg,rgba(14,27,42,.90),rgba(14,27,42,.94)),
+      url('https://optimumsolarpower.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-29-at-6.28.54-AM.jpeg') center/cover no-repeat;
+    background-color:var(--deep)}
+  .fingrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:34px}
+  @media(max-width:900px){.fingrid{grid-template-columns:1fr 1fr}}
+  .fi{border:1px solid var(--line);border-radius:6px;padding:22px;background:rgba(255,255,255,.04)}
+  .fi h3{font-size:20px;color:var(--gold);margin-bottom:8px}
+  .fi p{font-size:13.5px;color:rgba(255,255,255,.70)}
+
+  /* AREAS */
+  .areas{background:var(--paper)}
+  .pills{display:flex;flex-wrap:wrap;gap:9px;max-width:880px}
+  .pl{background:#fff;border:1px solid #e0dbd2;border-radius:999px;padding:8px 16px;font-size:13.5px;color:#3d4650}
+
+  /* CTA */
+  .final{background:var(--ink);color:#fff;text-align:center;padding:88px 0}
+  .final h2{font-size:41px;line-height:1.14;margin-bottom:16px}
+  @media(max-width:700px){.final h2{font-size:29px}}
+  .final p{font-size:17px;color:rgba(255,255,255,.68);max-width:620px;margin:0 auto 30px}
+  .fbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .b1{background:var(--gold);color:#141414;text-decoration:none;padding:15px 32px;border-radius:4px;font-weight:800;font-size:14.5px;letter-spacing:.05em;text-transform:uppercase}
+  .b1:hover{background:var(--gold-d)}
+  .b2{border:1px solid rgba(255,255,255,.36);color:#fff;text-decoration:none;padding:15px 32px;border-radius:4px;font-weight:700;font-size:14.5px;letter-spacing:.05em;text-transform:uppercase}
+  .b2:hover{border-color:var(--gold);color:var(--gold)}
+
+  footer{background:#070b11;color:rgba(255,255,255,.42);padding:34px 0;font-size:12.5px}
+  .fin2{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .demoflag{background:var(--gold);color:#141414;text-align:center;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:8px}
+</style>
+</head>
+<body>
+
+<div class="demoflag">Concept design prepared for Optimum Solar Power — not a live site</div>
+
+<nav>
+  <div class="wrap navin">
+    <div class="logo">Optimum <span>Solar Power</span></div>
+    <ul class="navlinks">
+      <li><a href="#svc">Commercial</a></li>
+      <li><a href="#lic">Licensing</a></li>
+      <li><a href="#cs">Projects</a></li>
+      <li><a href="#fin">Financing</a></li>
+      <li><a href="#areas">Service Area</a></li>
+    </ul>
+    <a class="navcall" href="#">(951) 000-0000</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap herogrid">
+    <div>
+      <div class="eyebrow">Commercial · Government · Agricultural Solar</div>
+      <h1>Licensed for the work<br>most solar companies<br><em>have to subcontract.</em></h1>
+      <p class="lede">A General Engineering, C-10 Electrical and C-46 Solar — held in-house since 2017. Ground mounts, carports, substations and switchgear on one licence stack, with PPA and lease financing for schools, municipalities and growers across Southern California.</p>
+      <div class="credrow">
+        <div class="cred">CSLB <b>#1024381</b> — Active</div>
+        <div class="cred"><b>A</b> General Engineering</div>
+        <div class="cred"><b>C-10</b> Electrical</div>
+        <div class="cred"><b>C-46</b> Solar</div>
+        <div class="cred">Workers' Comp <b>Active</b></div>
+      </div>
+    </div>
+
+    <div class="formcard">
+      <div class="ft">Request a commercial assessment</div>
+      <div class="fs">Site walk, production model and financing options — reviewed by a licensed engineer, not a sales rep.</div>
+      <form onsubmit="return false">
+        <label for="n">Name</label>
+        <input id="n" type="text" placeholder="Full name">
+        <label for="o">Organization</label>
+        <input id="o" type="text" placeholder="Company, district or agency">
+        <label for="p">Phone</label>
+        <input id="p" type="tel" placeholder="(951) 000-0000">
+        <label for="t">Project type</label>
+        <select id="t">
+          <option>Commercial rooftop</option>
+          <option>Ground mount / carport</option>
+          <option>School or government facility</option>
+          <option>Agricultural / pump load</option>
+          <option>Battery storage or EV charging</option>
+          <option>Electrical / switchgear only</option>
+        </select>
+        <button class="btn" type="submit">Request Assessment</button>
+      </form>
+      <div class="fnote">No obligation. Assessments typically returned within 5 business days.</div>
+    </div>
+  </div>
+</header>
+
+<div class="trust">
+  <div class="wrap trustin">
+    <div class="ti"><div class="n">2017</div><div class="l">Licensed &amp; Incorporated</div></div>
+    <div class="ti"><div class="n">A · C-10 · C-46</div><div class="l">Held In-House</div></div>
+    <div class="ti"><div class="n">5.0★</div><div class="l">Google Rated</div></div>
+    <div class="ti"><div class="n">PPA</div><div class="l">$0 Capital Options</div></div>
+    <div class="ti"><div class="n">SoCal</div><div class="l">Riverside &amp; Beyond</div></div>
+  </div>
+</div>
+
+<section id="svc">
+  <div class="wrap">
+    <div class="sechead">
+      <div class="eyebrow">What We Build</div>
+      <h2>Three tracks, one contractor.</h2>
+      <p>Most solar companies are C-46 only and bring in an electrical contractor for anything past the inverter. The A and C-10 licences mean the medium-voltage side stays in-house — one schedule, one point of accountability.</p>
+    </div>
+    <div class="svc">
+
+      <div class="scard">
+        <div class="top" style="background-image:linear-gradient(180deg,rgba(14,27,42,.15),rgba(14,27,42,.55)),url('https://optimumsolarpower.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-29-at-6.28.54-AM-2.jpeg')">
+          <div class="badge">Commercial</div>
+        </div>
+        <div class="body">
+          <h3>Commercial &amp; Industrial</h3>
+          <p>Rooftop, ground mount and carport systems sized against your actual load profile and demand charges — not a rule of thumb.</p>
+          <ul>
+            <li>Production modelling &amp; utility interconnection</li>
+            <li>Demand-charge and TOU analysis</li>
+            <li>Battery storage sizing</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="scard">
+        <div class="top" style="background-image:linear-gradient(180deg,rgba(14,27,42,.15),rgba(14,27,42,.55)),url('https://optimumsolarpower.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-29-at-6.28.54-AM.jpeg')">
+          <div class="badge">Public Sector</div>
+        </div>
+        <div class="body">
+          <h3>Schools &amp; Government</h3>
+          <p>Public procurement work with the documentation, insurance and licensing trail it requires — including PPA structures that need no capital budget.</p>
+          <ul>
+            <li>PPA, lease and bond-compatible structures</li>
+            <li>Prevailing-wage capable</li>
+            <li>Phased builds around term schedules</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="scard">
+        <div class="top" style="background-image:linear-gradient(135deg,#16283c,#0e1b2a)">
+          <div class="badge">Electrical</div>
+        </div>
+        <div class="body">
+          <h3>High-Voltage &amp; Electrical</h3>
+          <p>Substations, transformers, switchgear and UPS — the scope that usually sends a solar contractor looking for a partner.</p>
+          <ul>
+            <li>Medium/high-voltage distribution</li>
+            <li>Service upgrades &amp; switchgear</li>
+            <li>EV charging infrastructure</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="lic" id="lic">
+  <div class="wrap licgrid">
+    <div>
+      <div class="eyebrow" style="color:var(--gold-d);margin-bottom:14px">The Licence Stack</div>
+      <h2 style="font-size:39px;line-height:1.14;margin-bottom:16px">The A licence is the one to ask about.</h2>
+      <p style="font-size:16.5px;color:#5c6672;margin-bottom:14px">A General Engineering covers fixed works — foundations, trenching, ground-mount structures, utility interconnection. It's what ground mounts and carports actually require, and most residential-first solar companies don't hold one.</p>
+      <p style="font-size:16.5px;color:#5c6672">Verify any of it yourself at cslb.ca.gov. Licence #1024381 — active, no complaints, workers' compensation in force.</p>
+    </div>
+    <div class="licbox">
+      <div class="lb"><div class="c">A</div><div class="t">General Engineering</div><div class="d">Fixed works, foundations, ground mounts, interconnection.</div></div>
+      <div class="lb"><div class="c">C-10</div><div class="t">Electrical</div><div class="d">Full electrical scope in-house, no subcontracted panel work.</div></div>
+      <div class="lb"><div class="c">C-46</div><div class="t">Solar</div><div class="d">Solar thermal and photovoltaic installation.</div></div>
+      <div class="lb"><div class="c">✓</div><div class="t">Bond &amp; Comp</div><div class="d">Contractor bond and active workers' compensation on file.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs" id="cs">
+  <div class="wrap">
+    <div class="sechead center">
+      <div class="eyebrow">Project Record</div>
+      <h2>Where the case studies go.</h2>
+      <p>This is the section that wins commercial shortlists — client type, system size, outcome. The projects already exist; they've never been published. Below is the format, filled with placeholders until the real numbers are supplied.</p>
+    </div>
+    <div class="csgrid">
+      <div class="cc">
+        <div class="ch"><div class="kw">— kW</div><div class="ct">School District</div></div>
+        <div class="cb"><h3>Placeholder — Public Sector</h3><p>System size, annual production, structure (PPA / bond), and first-year utility saving. Named district where permission allows.</p></div>
+      </div>
+      <div class="cc">
+        <div class="ch"><div class="kw">— kW</div><div class="ct">Industrial Rooftop</div></div>
+        <div class="cb"><h3>Placeholder — Commercial</h3><p>Load profile, demand-charge reduction, interconnection timeline, and whether storage was included.</p></div>
+      </div>
+      <div class="cc">
+        <div class="ch"><div class="kw">— kW</div><div class="ct">Agricultural</div></div>
+        <div class="cb"><h3>Placeholder — Growers</h3><p>Pump load offset, ground-mount acreage, and the season-to-season cost change the operator actually saw.</p></div>
+      </div>
+    </div>
+    <div class="csnote">Placeholders shown deliberately — no client, kW figure or outcome has been invented here.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sechead">
+      <div class="eyebrow">How It Runs</div>
+      <h2>Four steps, and you know the number before step three.</h2>
+    </div>
+    <div class="proc">
+      <div class="pstep"><div class="num">01</div><h3>Load review</h3><p>Twelve months of billing data read properly — demand charges, TOU windows, ratchets.</p></div>
+      <div class="pstep"><div class="num">02</div><h3>Site walk</h3><p>Roof, ground or canopy structure assessed alongside the electrical service capacity.</p></div>
+      <div class="pstep"><div class="num">03</div><h3>Model &amp; financing</h3><p>Production model with cash, loan, lease and PPA side by side. You pick the structure.</p></div>
+      <div class="pstep"><div class="num">04</div><h3>Build &amp; interconnect</h3><p>Permits, install, inspection and utility interconnection managed as one schedule.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fin" id="fin">
+  <div class="wrap">
+    <div class="sechead">
+      <div class="eyebrow" style="color:var(--gold)">Financing</div>
+      <h2 style="color:#fff">Four ways to pay for it. One of them is nothing.</h2>
+      <p style="color:rgba(255,255,255,.68)">Capital budget is the usual blocker on commercial and public-sector solar. A PPA removes it — you buy the electricity, not the equipment.</p>
+    </div>
+    <div class="fingrid">
+      <div class="fi"><h3>PPA</h3><p>No capital outlay. You pay per kWh produced, typically below the utility rate.</p></div>
+      <div class="fi"><h3>Lease</h3><p>Fixed monthly cost, maintenance included, off the capital budget line.</p></div>
+      <div class="fi"><h3>Loan</h3><p>Own the asset and the incentives, spread the cost across the payback period.</p></div>
+      <div class="fi"><h3>Cash</h3><p>Shortest payback and full incentive capture where the budget allows it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sechead">
+      <div class="eyebrow">Service Area</div>
+      <h2>Southern California, from Riverside out.</h2>
+    </div>
+    <div class="pills">
+      <span class="pl">Riverside</span><span class="pl">Moreno Valley</span><span class="pl">Corona</span>
+      <span class="pl">Temecula</span><span class="pl">Murrieta</span><span class="pl">San Bernardino</span>
+      <span class="pl">Ontario</span><span class="pl">Rancho Cucamonga</span><span class="pl">Fontana</span>
+      <span class="pl">Redlands</span><span class="pl">Hemet</span><span class="pl">Perris</span>
+      <span class="pl">Palm Springs</span><span class="pl">Coachella Valley</span><span class="pl">Orange County</span>
+      <span class="pl">Los Angeles County</span><span class="pl">San Diego County</span>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Send us the last twelve bills.</h2>
+    <p>That's the whole starting point. We'll come back with a production model, a financing comparison and a straight answer on whether the project is worth doing.</p>
+    <div class="fbtns">
+      <a class="b1" href="#">Request Assessment</a>
+      <a class="b2" href="#">Verify Licence #1024381</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fin2">
+    <div>Optimum Solar Power · Riverside, CA · CSLB #1024381</div>
+    <div>Concept design — AG Consulting</div>
+  </div>
+</footer>
+
+</body>
+</html>
